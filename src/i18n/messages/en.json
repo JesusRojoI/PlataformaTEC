@@ -1,0 +1,874 @@
+{
+  "header": {
+    "organization": "Who We Are",
+    "options": "Services",
+    "alternatives": "Solutions",
+    "support": "Help",
+    "language": "ESP",
+    "callUs": "Direct Line",
+    "phone": "+52 55 5682 4394",
+    "menu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "address": "Avenida Insurgentes Sur, Nº933, Int 102, Piso 1, Colonia Nápoles, Alcaldía Benito Juárez, C.P, 03810, CDMX",
+    "phone": "+52 55 5682 4394",
+    "email": "cuentanos@plataformatec.com.mx",
+    "company": "Company",
+    "home": "Home",
+    "organization": "Who We Are",
+    "options": "Services",
+    "alternatives": "Solutions",
+    "support": "Help",
+    "privacy": "Privacy Notice",
+    "terms": "Terms of Use",
+    "refunds": "Returns & Refunds",
+    "copyright": "© 2026 Plataformatec. All rights reserved."
+  },
+  "hero": {
+    "badge": "Applied science · Real technology",
+    "title": "We move your project forward with science and technology",
+    "titleHighlight": "science and technology",
+    "description": "We turn complex challenges into measurable results. By combining the scientific method, advanced digital tools, and hands-on technical expertise, we design solutions that help your operation grow.",
+    "cta": "Get to know us",
+    "secondaryCta": "Explore our services",
+    "pillars": [
+      "Data-driven assessment",
+      "Technology tailored to your operation",
+      "Support from start to finish"
+    ],
+    "floatTitle": "Science + Technology",
+    "floatText": "Solutions built to last",
+    "floatBadge": "Tailor-made"
+  },
+  "about": {
+    "badge": "Our essence",
+    "title": "Method, innovation, and results you can measure",
+    "description": "Plataformatec was born from a curiosity for building and a commitment to technical precision. We support every client with comprehensive scientific and technological services shaped around their context and growth goals.",
+    "cta": "Learn more about us",
+    "points": [
+      "Multidisciplinary teams",
+      "Verifiable technical standards",
+      "Solutions that scale with you"
+    ]
+  },
+  "services": {
+    "badge": "Tailored to you",
+    "title": "Scientific and technological capabilities",
+    "description": "We bring together a full portfolio of scientific and technological services to take your company's performance to the next level.",
+    "cta": "Explore every service",
+    "items": [
+      {
+        "title": "Research and Scientific Consulting",
+        "description": "We study every initiative with scientific depth and review each detail through custom analyses that combine controlled experiments, mathematical simulations, and advanced statistics. The result is validated processes, clear areas for improvement, and strategic decisions backed by verifiable information. Our advisory adapts to any industry without lowering quality standards.",
+        "beneficios": [
+          "Clear, detailed technical reports that make important decisions easier.",
+          "Validation of processes and products through scientific methods that reduce errors and uncertainty.",
+          "Early detection of innovation opportunities supported by objective data.",
+          "Ongoing support to adjust and refine based on tangible evidence."
+        ]
+      },
+      {
+        "title": "Regulatory and Compliance Management",
+        "description": "Making sense of regulations can be hard for any company. We walk with you step by step so your products, services, and processes meet the technical and legal rules of your industry. We review current legislation, prepare the required documentation, and design workflows that lower legal risk and smooth the path to audits and certifications, so you can focus on growing the business.",
+        "beneficios": [
+          "Protection against fines and legal disputes caused by regulatory breaches.",
+          "Complete guidance to prepare and present your case before certification bodies.",
+          "Internal processes that keep compliance current and up to date.",
+          "Time and resource savings in every audit and certification cycle.",
+          "Greater credibility and trust with clients, partners, and stakeholders."
+        ]
+      },
+      {
+        "title": "Technical Training for Your Team",
+        "description": "Up-to-date knowledge is what sets leading companies apart. Our training programs give your staff the skills they need to face technical and scientific challenges with confidence. We deliver sessions that blend theory and practice on the latest trends in methods, tools, and regulations, adapted to your organization's timing and goals. The immediate result is a better-prepared, motivated team focused on adding real value.",
+        "beneficios": [
+          "Continuous updating that keeps your team at the forefront of its discipline.",
+          "Development of key technical and scientific skills to improve performance.",
+          "Knowledge that can be applied from day one to everyday tasks.",
+          "Better internal communication and teamwork through current dynamics.",
+          "Higher productivity and fewer operational mistakes."
+        ]
+      },
+      {
+        "title": "Custom Scientific and Technical Software",
+        "description": "We build digital tools for technical and scientific settings: applications, web platforms, and systems that simplify the management, processing, and simulation of complex information. We accompany you from the first sketch to launch, taking care of ease of use, data protection, and the ability to grow without friction. The goal is to automate repetitive tasks and strengthen advanced data interpretation for better decisions.",
+        "beneficios": [
+          "Custom applications that address real needs in technical and scientific work.",
+          "Automation of complex processes that reduces manual work and errors.",
+          "Platform integration that speeds up data flow and collaboration.",
+          "Powerful data analysis and visualization tools that generate business intelligence.",
+          "Ongoing maintenance and evolution to preserve performance and security."
+        ]
+      },
+      {
+        "title": "Innovation and Technology Transformation",
+        "description": "When technology moves so fast, staying current makes all the difference. We design custom solutions that renew your production and management processes with advanced resources such as automation, artificial intelligence, and real-time monitoring. The goal is clear: raise performance, lower operating costs, and expand your company's ability to respond nimbly to the challenges ahead.",
+        "beneficios": [
+          "A notable improvement in operational performance through intelligent task automation.",
+          "Lower costs and shorter timelines compared with manual or outdated methods.",
+          "Flexible technologies that follow the natural evolution of your business.",
+          "Data available instantly for fast, well-founded decisions.",
+          "A stronger competitive position in both local and international markets."
+        ]
+      },
+      {
+        "title": "Quality Management Systems",
+        "description": "Delivering excellence is essential to stand out in increasingly competitive markets. We implement quality assurance and control schemes that verify compliance with rigorous national and international standards at every stage of the process. Through inspections, audits, and periodic tests, we confirm conformity and drive continuous improvement, protecting the reputation and trust your customers place in your brand.",
+        "beneficios": [
+          "A sharp reduction in failures, defects, and rework, along with the resource savings that brings.",
+          "Certainty of alignment with official standards, opening the door to new markets.",
+          "Progressive improvement of processes and products that strengthens customer loyalty.",
+          "A stronger corporate reputation through widely recognized quality seals.",
+          "Specific training for teams in quality systems and practices."
+        ]
+      }
+    ]
+  },
+  "products": {
+    "items": [
+      {
+        "name": "Custom Alternative"
+      },
+      {
+        "name": "Comprehensive Digital Transformation"
+      },
+      {
+        "name": "Innovative Product Development"
+      },
+      {
+        "name": "Mid-Level Technical Audit"
+      },
+      {
+        "name": "Complete Technical Audit"
+      },
+      {
+        "name": "Regulatory and Compliance Consulting"
+      },
+      {
+        "name": "Custom Software Development"
+      },
+      {
+        "name": "Basic Software Development"
+      },
+      {
+        "name": "Mid-Level System Implementation"
+      },
+      {
+        "name": "Basic Quality System Implementation"
+      },
+      {
+        "name": "Intensive Technical Training"
+      },
+      {
+        "name": "Basic Prototype Development"
+      },
+      {
+        "name": "Mid-Level Consulting"
+      },
+      {
+        "name": "Basic Consulting"
+      },
+      {
+        "name": "Quick Analysis"
+      }
+    ],
+    "badge": "Solutions",
+    "title": "Options built for your organization",
+    "description": "Browse our premium alternatives for companies seeking superior quality, ongoing innovation, and results you can verify.",
+    "addToCart": "Add to My Cart",
+    "viewDetails": "Explore Details",
+    "cta": "See All Solutions",
+    "price": "+ VAT"
+  },
+  "contact": {
+    "badge": "Let's Talk",
+    "title": "Let's talk about your next project",
+    "description": "Tell us what you have in mind and see how we can move your company forward with leading scientific and technological solutions.",
+    "form": {
+      "title": "Send Us a Message",
+      "description": "At Plataformatec we put clarity, excellence, and responsibility first, so every service delivers concrete, measurable value for your company.",
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email Address",
+      "message": "Message",
+      "namePlaceholder": "Enter your full name",
+      "phonePlaceholder": "+52 55 1234 5678",
+      "emailPlaceholder": "name@company.com",
+      "messagePlaceholder": "Tell us about your project or question...",
+      "required": "Fields marked with * are required",
+      "characters": "characters",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message Sent!",
+      "successMessage": "We will get back to you very soon.",
+      "privacy": "We protect your data and never share your information with third parties.",
+      "errors": {
+        "nameRequired": "Please enter your name",
+        "nameMin": "Name must be at least 3 characters",
+        "phoneRequired": "Please enter a contact phone",
+        "phoneInvalid": "Enter a valid phone number (8 to 15 digits)",
+        "emailRequired": "Please enter your email address",
+        "emailInvalid": "Enter a valid email address",
+        "messageRequired": "Please enter your message",
+        "messageMin": "Message must be at least 10 characters"
+      }
+    },
+    "info": {
+      "title": "Contact Details",
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone",
+      "hours": "Hours",
+      "hoursValue": "Monday to Friday: 9:00 - 18:00",
+      "saturday": "Saturday: 9:00 - 13:00",
+      "coverage": "Coverage: Mexico City and metropolitan area"
+    }
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyDescription": "Explore our solutions and pick the one that fits you best",
+    "viewAlternatives": "View Solutions",
+    "product": "Product",
+    "price": "Price",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "coupon": "Discount coupon",
+    "apply": "Apply",
+    "couponsAvailable": "Available coupons:",
+    "summary": "Order Summary",
+    "iva": "VAT (16%)",
+    "discount": "Discount",
+    "total": "Total",
+    "checkout": "Continue to Payment",
+    "continueShopping": "← Keep exploring",
+    "emptyCart": "Empty Cart",
+    "taxNote": "Taxes and shipping charges are calculated at checkout"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "haveCoupon": "Have a coupon? Click here to enter it",
+    "coupon": "Coupon:",
+    "addCoupon": "Apply Coupon",
+    "couponApplied": "Coupon applied",
+    "billing": "Billing Details",
+    "firstName": "First Name(s)",
+    "lastName": "Last Names",
+    "country": "Country or Region",
+    "street": "Street and Number",
+    "streetPlaceholder": "Enter the street name and number",
+    "colonia": "Neighborhood, apartment, suite, etc. (optional)",
+    "coloniaPlaceholder": "Neighborhood, apartment, suite, etc. (optional)",
+    "city": "City or Locality",
+    "state": "State",
+    "cp": "ZIP Code",
+    "phone": "Phone (optional)",
+    "email": "Email Address",
+    "additional": "Additional Information",
+    "additionalLabel": "Order Notes (optional)",
+    "additionalPlaceholder": "Add directions, delivery references, or any useful detail",
+    "order": "Your Order",
+    "payment": "PAYMENT DETAILS",
+    "cardType": "Credit or Debit Card",
+    "cardName": "Name as Shown on Card",
+    "cardNamePlaceholder": "First and last name",
+    "cardNumber": "Card Number",
+    "cardExpiry": "Expiration Date",
+    "cardExpiryPlaceholder": "MM / YY",
+    "cvv": "CVV",
+    "cvvPlaceholder": "***",
+    "securePayment": "Secure payment processed by:",
+    "placeOrder": "Confirm Order",
+    "processing": "Processing payment...",
+    "privacy": "We use your personal data to manage your order, improve your experience on this site, and for the purposes described in our privacy notice."
+  },
+  "success": {
+    "title": "Payment Complete!",
+    "thanks": "Thank you for your purchase",
+    "orderDetails": "Order Summary",
+    "orderId": "Order ID",
+    "transactionId": "Transaction ID",
+    "date": "Date",
+    "card": "Card",
+    "address": "Shipping Address",
+    "products": "Products",
+    "quantity": "Quantity",
+    "paymentSummary": "Payment Details",
+    "emailSent": "We sent your receipt to",
+    "checkSpam": "If you can't find it, check your spam folder",
+    "backHome": "Back to Home",
+    "continueShopping": "Continue Shopping"
+  },
+  "organization": {
+    "title": "Who We Are",
+    "breadcrumb": "Home",
+    "about": {
+      "badge": "Our Identity",
+      "title": "Science and Technology Put to Work",
+      "description1": "Our purpose is to turn complex information and processes into clear, useful answers that fit what your organization truly needs, whether your project is local or international.",
+      "description2": "We support applied research and technical advisory as well as engineering for new products: we are the strategic partner every ambitious project needs when it seeks rigor, precision, and verifiable results.",
+      "description3": "That is how, at Plataformatec, the scientific method and technological tools come together to speed up your business evolution."
+    },
+    "value": {
+      "badge": "What We Bring",
+      "title": "Our Areas of Work",
+      "description": "Specialists from different disciplines, current technological infrastructure, and well-defined processes that take your company toward a new level of innovation and competitiveness.",
+      "commitment": "Our Commitment",
+      "commitmentContent": "We dig into your company's operations and information flows to turn them into clear, effective strategies aligned with your reality, whether the project is local or crosses borders.",
+      "mission": "Our Mission",
+      "missionContent": "To promote innovative solutions that combine scientific rigor with the latest technological advances, expanding the reach and effectiveness of every initiative.",
+      "team": "Our Team",
+      "teamContent": "We bring together high-level specialists in engineering, data analysis, regulatory compliance, technology development, and scientific consulting who work as one team to give you solid, scalable certainty."
+    }
+  },
+  "email": {
+    "contact": {
+      "subject": "New contact message from {name}",
+      "adminTitle": "New message on Plataformatec",
+      "userSubject": "We received your inquiry, {name}",
+      "userTitle": "Thank you for writing to us, {name}",
+      "userMessage": "Your message is now with our team. You will receive a reply shortly.",
+      "summary": "Here is what you shared with us:",
+      "regards": "Kind regards,",
+      "team": "The Plataformatec Team"
+    },
+    "order": {
+      "adminSubject": "🛒 New order: {orderId} - {customerName}",
+      "userSubject": "✅ Purchase confirmation - {orderId}",
+      "userTitle": "Payment Complete!",
+      "userThanks": "Thank you for your purchase, {customerName}.",
+      "orderDetails": "Order Summary",
+      "shippingAddress": "Shipping Address",
+      "products": "Products",
+      "subtotal": "Subtotal",
+      "iva": "VAT (16%)",
+      "discount": "Discount",
+      "total": "Total Paid",
+      "questions": "If you have questions about your order, write to us at",
+      "regards": "Kind regards,",
+      "team": "The Plataformatec Team",
+      "newOrder": "New order received",
+      "client": "Client",
+      "phone": "Phone",
+      "address": "Address"
+    }
+  },
+  "productDetail": {
+    "items": [
+      {
+        "name": "Custom Alternative",
+        "description": "Solution tailored to your specific needs.",
+        "services": "Solution fully adapted to the client's requirements.",
+        "features": [
+          "Personalized consulting",
+          "Custom design",
+          "Dedicated support",
+          "No-obligation quote"
+        ]
+      },
+      {
+        "name": "Comprehensive Digital Transformation",
+        "description": "Modernize all your business processes with intelligent digital solutions.",
+        "services": "Process reengineering, implementation of advanced technologies, and complete online team training for up to 4 hours.",
+        "features": [
+          "Priority technical support",
+          "Personalized consulting",
+          "Satisfaction guarantee",
+          "Complete documentation"
+        ]
+      },
+      {
+        "name": "Innovative Product Development",
+        "description": "Turn your ideas into tangible products with our comprehensive development process.",
+        "services": "Research, design and prototyping of a new product.",
+        "features": [
+          "Priority technical support",
+          "Personalized consulting",
+          "Satisfaction guarantee",
+          "Complete documentation"
+        ]
+      },
+      {
+        "name": "Mid-Level Technical Audit",
+        "description": "Mid-level technical review to assess systems and processes.",
+        "services": "Comprehensive review of processes, systems and technical documentation.",
+        "features": [
+          "Systems evaluation",
+          "Findings report",
+          "Practical recommendations",
+          "Basic follow-up"
+        ]
+      },
+      {
+        "name": "Complete Technical Audit",
+        "description": "Comprehensive evaluation of systems and processes with a detailed report.",
+        "services": "Comprehensive review of processes, systems and technical documentation, with detailed report and recommendations.",
+        "features": [
+          "Priority technical support",
+          "Personalized consulting",
+          "Satisfaction guarantee",
+          "Complete documentation"
+        ]
+      },
+      {
+        "name": "Regulatory and Compliance Consulting",
+        "description": "Advisory to comply with technical and legal regulations in your sector.",
+        "services": "Advisory to comply with sector-specific technical and legal regulations.",
+        "features": [
+          "Regulatory analysis",
+          "Compliance plan",
+          "Legal documentation",
+          "Regulatory monitoring"
+        ]
+      },
+      {
+        "name": "Custom Software Development",
+        "description": "Creation of custom applications for analysis or simulations.",
+        "services": "Development of a custom application for analysis or simulations.",
+        "features": [
+          "Full-stack development",
+          "Scalable architecture",
+          "Quality testing",
+          "Deployment and support"
+        ]
+      },
+      {
+        "name": "Basic Software Development",
+        "description": "Basic application for technical analysis or simulations.",
+        "services": "Development of a basic application for technical analysis or simulations.",
+        "features": [
+          "Essential functionalities",
+          "User-friendly interface",
+          "Basic testing",
+          "User documentation"
+        ]
+      },
+      {
+        "name": "Mid-Level System Implementation",
+        "description": "Design and implementation of a mid-level quality management system.",
+        "services": "Design and implementation of a mid-level quality management system with 45 minutes of online advisory.",
+        "features": [
+          "Complete configuration",
+          "Data migration",
+          "Initial training",
+          "Post-implementation support"
+        ]
+      },
+      {
+        "name": "Basic Quality System Implementation",
+        "description": "Start-up of a basic quality management system.",
+        "services": "Design and implementation of a basic quality management system.",
+        "features": [
+          "Quality manual",
+          "Basic procedures",
+          "Record formats",
+          "Initial audit"
+        ]
+      },
+      {
+        "name": "Intensive Technical Training",
+        "description": "1-day online course on specific technical topics.",
+        "services": "1-day online course on specific topics such as quality control or software development.",
+        "features": [
+          "Intensive sessions",
+          "Didactic material",
+          "Practical exercises",
+          "Certificate of attendance"
+        ]
+      },
+      {
+        "name": "Basic Prototype Development",
+        "description": "Creation of a basic software or technological tool prototype.",
+        "services": "Creation of a basic custom software or technological tool prototype.",
+        "features": [
+          "Conceptual design",
+          "Functional prototype",
+          "Proof of concept",
+          "Feasibility report"
+        ]
+      },
+      {
+        "name": "Mid-Level Consulting",
+        "description": "50-minute online advisory with analysis and suggestions.",
+        "services": "50-min online advisory, process analysis and improvement suggestions.",
+        "features": [
+          "Consultation sessions",
+          "Situation analysis",
+          "Recommendations",
+          "Summary report"
+        ]
+      },
+      {
+        "name": "Basic Consulting",
+        "description": "20-minute online advisory with basic suggestions.",
+        "services": "20-min online advisory, process analysis and basic improvement suggestions.",
+        "features": [
+          "Personalized consultation",
+          "Initial recommendations",
+          "Next steps guide",
+          "Email support"
+        ]
+      },
+      {
+        "name": "Quick Analysis",
+        "description": "Preliminary data review and express diagnosis.",
+        "services": "Preliminary data review and diagnosis.",
+        "features": [
+          "Express diagnosis",
+          "Brief report",
+          "Key recommendations",
+          "24h response"
+        ]
+      }
+    ]
+  },
+  "scratch": {
+    "title": "🎉 Scratch and Reveal Your Prize!",
+    "subtitle": "Scratch the gray area to see which discount you got.",
+    "emailLabel": "Enter your email to take part",
+    "emailPlaceholder": "name@email.com",
+    "startButton": "Start Scratching!",
+    "scratchHere": "Scratch here!",
+    "scratchHint": "Use your mouse or finger to scratch.",
+    "yourCoupon": "Coupon:",
+    "copyButton": "📋 Copy Coupon",
+    "copied": "✅ Copied!",
+    "claimButton": "Save and Close",
+    "emailError": "Enter a valid email"
+  },
+  "privacy": {
+    "title": "Privacy Notice",
+    "sections": [
+      {
+        "title": "Identity and Contact of the Controller",
+        "content1": "BADOLIA DISEÑOS S.A. DE C.V., commercially known as PLATAFORMATEC, is a Mexican company dedicated to bringing together science, technology, and applied innovation. Our website plataformatec.com.mx serves as a meeting point for professional, scientific, and technical services that help organizations grow through current methods.",
+        "content2": "Contact details:",
+        "contact": [
+          "• Legal name: BADOLIA DISEÑOS S.A. DE C.V.",
+          "• Website: plataformatec.com.mx",
+          "• Main email: cuentanos@plataformatec.com.mx",
+          "• Address: AVENIDA INSURGENTES SUR, N°933, INT 102 PISO 1, COLONIA NAPOLES, ALCALDIA BENITO JUAREZ, C.P. 03810, CDMX"
+        ],
+        "content3": "Reference regulatory framework: this notice is issued in accordance with the Federal Law on Protection of Personal Data Held by Private Parties, its regulations, and the guidelines of the National Institute for Transparency, Access to Information and Protection of Personal Data."
+      },
+      {
+        "title": "What Personal Data We May Collect",
+        "subsections": [
+          {
+            "heading": "Data that identifies you",
+            "content": "We request the basic information that allows us to recognize you within our scientific and technical services: full name, official identifiers such as RFC and CURP, relevant chronological references, and location data that facilitate in-person services when needed."
+          },
+          {
+            "heading": "Information about your company and project",
+            "content": "We may also obtain data about the organization you represent, such as its legal name, main business activity, corporate structure, tax information required for tax compliance, and technical project specifications, so we can tailor our services to your needs."
+          },
+          {
+            "heading": "Records of your digital activity",
+            "content": "Our systems automatically store browsing patterns, preferences for technical content, download history for resources, configuration of the devices you use to access our services, and engagement metrics with our specialized content."
+          },
+          {
+            "heading": "Communications and documentation",
+            "content": "We keep the messages exchanged during projects, technical documentation shared in consulting processes, files and specifications for each initiative, progress reports, service results, and any satisfaction evaluations you share with us."
+          }
+        ]
+      },
+      {
+        "title": "How We Use Your Information",
+        "subsections": [
+          {
+            "heading": "Operational use (contractual purposes)",
+            "content": "Provision of scientific and technical services: we use your data to carry out scientific consulting, technology development, specialized technical advisory, and innovation project management; this includes adapting methodologies to your organization's profile and adjusting deliverables as agreed. Managing the consulting relationship: we follow up on communication during projects, coordinate deliveries and reviews according to schedule, process invoicing and financial aspects of the service, and keep complete documentation to maintain traceability. Legal and tax compliance: we process the information needed to meet tax obligations, keep records required by authorities, prepare compliance reports when requested, and manage legal aspects of intellectual property generated through collaborations."
+          },
+          {
+            "heading": "Additional uses (secondary purposes)",
+            "content": "Knowledge generation: we use aggregated and anonymized data to research technology trends, create new methodologies, prepare case studies useful to the sector, and contribute to the advancement of knowledge in our areas of expertise. Specialized communication: we share developments relevant to your industry, invitations to technical conferences and professional networking events, notices about new services related to your profile, and educational content that strengthens your organization's capabilities. Experience personalization: we adapt digital content to your area of expertise, suggest services based on your project history, create custom tracking dashboards, and optimize interfaces for the way you work."
+          },
+          {
+            "heading": "How to object",
+            "content": "If you do not want your information used for these additional purposes, you may tell us expressly at cuentanos@plataformatec.com.mx. That decision will not affect the quality or availability of our main services."
+          }
+        ]
+      },
+      {
+        "title": "Cookies and Tracking Technologies",
+        "subsections": [
+          {
+            "heading": "Essential cookies",
+            "content": "These technologies support the basic operation of our website: they keep your session active while you use technical tools, preserve security settings to protect sensitive project information, and let you move smoothly between the different sections of our services."
+          },
+          {
+            "heading": "Cookies for content personalization",
+            "content": "We apply technologies that automatically adjust what you see based on your scientific discipline or technical area of interest, remember your data visualization preferences, preserve analytical tool settings, and improve how complex information is presented according to your stated level of expertise."
+          },
+          {
+            "heading": "Advanced analytics cookies",
+            "content": "We use Google Analytics 4 configured for scientific and technical environments, along with proprietary tools that study how technical resources are used, assess the effectiveness of our consulting methodologies, identify delivery improvement opportunities, and measure satisfaction with specialized services."
+          },
+          {
+            "heading": "Professional engagement cookies",
+            "content": "We use LinkedIn Campaign Manager to reach relevant technical audiences, Google Ads aimed at science and technology professionals, and remarketing systems that show advanced content to visitors with an identified technical profile."
+          }
+        ]
+      },
+      {
+        "title": "Your Data Rights",
+        "rights": [
+          {
+            "heading": "Right of access",
+            "content": "You may request a detailed report of all personal information we process: the context in which it was collected, the purposes of use, the history of changes, the third parties that have had access, the security measures applied, and the complete timeline of processing."
+          },
+          {
+            "heading": "Right of rectification",
+            "content": "You may update information that has changed, correct inaccurate data that affects the quality of our services, complete missing information that improves personalization, and modify your communication and data processing preferences as your needs evolve."
+          },
+          {
+            "heading": "Right of cancellation",
+            "content": "You may request that we delete specific categories of your personal data, erase all of your information from our systems, keep only data required by law, or anonymize information for statistical uses that do not allow you to be identified."
+          },
+          {
+            "heading": "Right of opposition",
+            "content": "You may object to the use of your data for specific purposes while keeping other services active, suspend commercial communications without affecting technical services, limit processing to contractual purposes only, or set specific restrictions on certain types of processing."
+          },
+          {
+            "heading": "Right of portability",
+            "content": "You may request your data in structured, industry-standard formats compatible with common scientific tools, organized according to recognized technical taxonomies, and accompanied by metadata that makes it easier to interpret and use in other systems."
+          },
+          {
+            "heading": "Right to limit processing",
+            "content": "You may request temporary suspension of processing while questions about its accuracy or legality are resolved, during reviews of contracts or terms of service, when legal proceedings are pending, or while requests related to other rights are being evaluated."
+          }
+        ],
+        "procedure": {
+          "title": "How to Exercise Your Rights",
+          "steps": [
+            {
+              "label": "Contact channels:",
+              "items": [
+                "Email: cuentanos@plataformatec.com.mx"
+              ]
+            },
+            {
+              "label": "Documents to submit:",
+              "items": [
+                "Valid official identification of the data subject or legal representative",
+                "Clear description of the right you wish to exercise",
+                "Precise identification of the data covered by your request",
+                "Evidence of the contractual or service relationship",
+                "Additional documents that help locate the information"
+              ]
+            },
+            {
+              "label": "Response timelines:",
+              "items": [
+                "Acknowledgement of receipt: approximately 2 business days",
+                "Substantive response: 20 business days from receipt",
+                "Implementation of the request: 15 business days after the response",
+                "Notice of completion: 3 business days after implementation"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Privacy Contact Channel",
+        "content": "Privacy Center of Excellence - BADOLIA DISEÑOS S.A. DE C.V. Data Protection Division – PLATAFORMATEC",
+        "email": "cuentanos@plataformatec.com.mx"
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms and Conditions",
+    "sections": [
+      {
+        "title": "General Provisions",
+        "subsections": [
+          {
+            "heading": "What the digital platform is",
+            "content": "PLATAFORMATEC is a digital site focused on bringing together science, technology, and innovation, operated by BADOLIA DISEÑOS S.A. DE C.V., a Mexican commercial company that develops and provides professional, scientific, and technical services to organizations seeking to accelerate their innovation and technological development capacity."
+          },
+          {
+            "heading": "Scope of application",
+            "content": "These terms govern access to and use of the services, tools, content, and features available at plataformatec.com.mx, as well as any subdomain, mobile application, API, widget, or associated technology that we expressly identify as part of PLATAFORMATEC."
+          },
+          {
+            "heading": "Contractual nature",
+            "content": "By using our services you enter into a valid contract with BADOLIA DISEÑOS S.A. DE C.V., governed by applicable Mexican law. If you act on behalf of an organization, you represent that you have sufficient authority to bind it contractually."
+          }
+        ]
+      },
+      {
+        "title": "Scientific and Technical Services",
+        "subsections": [
+          {
+            "heading": "Scientific consulting",
+            "content": "Comprehensive technology assessment: we evaluate current technological capabilities, identify gaps in innovation processes, analyze the organization's digital maturity, and draw up scientific roadmaps that optimize resources and accelerate research and development results. Specialized methodologies: we design management frameworks for scientific projects, applied research protocols by sector, systems to measure innovation impact, and technology transfer models that make it easier to put scientific advances into practice. Strategic innovation advisory: we guide the formulation of R&D&I strategies, the assessment of technical and commercial feasibility of projects, intellectual property management, and the creation of alliances with academic institutions and research centers."
+          },
+          {
+            "heading": "Technology platforms",
+            "content": "Scientific analysis tools: we provide access to software for mathematical modeling, process simulation, advanced statistical analysis, and visualization of complex data that supports evidence-based decisions. Technical project management systems: we offer platforms to plan research projects, track scientific milestones, manage R&D resources and budgets, and encourage collaboration among multidisciplinary teams in different locations. Resource libraries: we maintain up-to-date repositories of industry best practices, technical case studies, algorithms and mathematical models, and international standards relevant to different sectors."
+          },
+          {
+            "heading": "Training and development",
+            "content": "Technical update programs: we design and deliver specialized training on emerging technologies, advanced scientific methodologies, data analysis tools, and innovation management, adapted to each organization's needs. Personalized scientific mentoring: we provide individual support to researchers and technologists, guidance for scientific career development, help formulating research projects, and coaching to lead technical teams."
+          }
+        ]
+      },
+      {
+        "title": "Access Requirements",
+        "subsections": [
+          {
+            "heading": "Organizations",
+            "content": "Interested organizations must have legal personality duly established under the laws of their jurisdiction, full legal capacity to contract professional services, formally appointed representatives to make technical and financial decisions, and be current with all tax and regulatory obligations."
+          },
+          {
+            "heading": "Individual users",
+            "content": "Individual users must be of legal age (18 years or older) under the law of their place of residence, have full legal capacity, have technical training or professional experience sufficient to make effective use of our services, and act in their own name or with duly accredited representation."
+          },
+          {
+            "heading": "Professional and ethical standards",
+            "content": "All users agree to maintain scientific integrity in the use of our services, respect intellectual honesty and transparency when communicating results, comply with applicable research and development regulations in their sector, and contribute to the ethical advancement of knowledge through responsible practices."
+          }
+        ]
+      },
+      {
+        "title": "Code of Conduct and Proper Use",
+        "subsections": [
+          {
+            "heading": "Permitted and encouraged uses",
+            "content": "We authorize and encourage the use of our services for the legitimate advancement of scientific knowledge, the development of technological solutions that benefit society, ethical collaboration between researchers and organizations, the application of rigorous methodologies in business projects, and the responsible sharing of lessons learned and best practices."
+          },
+          {
+            "heading": "Prohibited uses",
+            "content": "Our services may not be used to infringe third-party intellectual property rights, develop technologies with potential for social or environmental harm without an appropriate ethical assessment, manipulate or falsify scientific data, engage in unfair competition using privileged information obtained through our services, or carry out any activity contrary to the ethical principles of scientific research."
+          },
+          {
+            "heading": "Responsibility for information",
+            "content": "Each user is responsible for the ethical and legal use of the information, tools, and services received, including compliance with the regulations of their jurisdiction, protection of confidential information shared in collaborations, acknowledgement of sources and contributions in publications or derivative developments, and immediate notice of any misuse or security incident they detect."
+          }
+        ]
+      },
+      {
+        "title": "Intellectual Property",
+        "subsections": [
+          {
+            "heading": "Rights of BADOLIA DISEÑOS",
+            "content": "We retain exclusive ownership of methodologies, algorithms, mathematical models, analytical frameworks, proprietary software, compiled databases, educational content developed internally, interface and user experience designs, registered trademarks and corporate identity elements, and any innovation or improvement created during the provision of services."
+          },
+          {
+            "heading": "Licenses granted to users",
+            "content": "We grant limited, non-exclusive, non-transferable, revocable licenses to use our tools and platforms while service contracts are in force, access educational content for the organization's internal use only, apply methodologies provided in specific contracted projects, and use analysis results for internal business decision-making."
+          },
+          {
+            "heading": "Joint developments",
+            "content": "When a project involves creating solutions together, we sign specific agreements that clearly define ownership of the resulting innovations, rights of use and commercial exploitation, mutual acknowledgement obligations, and mechanisms for resolving disputes over arising intellectual property."
+          },
+          {
+            "heading": "Client confidential information",
+            "content": "We recognize that our clients retain exclusive ownership of their business data, proprietary technical information, trade secrets shared during collaborations, results of customized projects, and any innovation developed mainly with their resources and knowledge."
+          }
+        ]
+      },
+      {
+        "title": "Responsibilities and Limitations",
+        "subsections": [
+          {
+            "heading": "Obligations of BADOLIA DISEÑOS S.A. DE C.V.",
+            "content": "We undertake to provide services under the highest professional industry standards, maintain digital platform availability of 99.5% per year excluding scheduled maintenance notified in advance, assign qualified and certified technical personnel to project execution, apply robust security measures to protect confidential information, and deliver results that meet agreed specifications within established timelines."
+          },
+          {
+            "heading": "Obligations of the user",
+            "content": "The contracting party agrees to provide complete, accurate, and up-to-date information needed for the effective provision of services, actively collaborate in project execution by assigning competent personnel and adequate resources, implement recommendations in line with scientific best practices, keep methodologies and proprietary tools confidential, and meet payment deadlines and contractual conditions."
+          },
+          {
+            "heading": "Scope of liability",
+            "content": "Advisory nature: our services consist of specialized technical advice based on scientific knowledge and industry best practices. We do not guarantee specific results and are not responsible for business or technical decisions made based on our recommendations, since external factors and circumstances specific to each organization may significantly influence final outcomes. Exclusion of indirect damages: BADOLIA DISEÑOS S.A. DE C.V. shall not be liable under any circumstances for indirect damages, loss of business opportunities, interruption of production processes, data loss not attributable to our systems, or consequential damages beyond the direct control of our professional services."
+          }
+        ]
+      },
+      {
+        "title": "Financial and Commercial Terms",
+        "subsections": [
+          {
+            "heading": "Billing models",
+            "content": "Project services: we quote each project after analyzing scope, technical complexity, required resources, and execution timeline. Billing is structured by delivery milestones with staggered payments that reflect the value generated at each stage. Scientific consulting retainer: for organizations that need continuous access to technical expertise, we offer monthly retainer models that guarantee priority availability of consultants, preferential access to new tools, and preferential pricing on additional projects."
+          }
+        ]
+      },
+      {
+        "title": "Governing Law and Jurisdiction",
+        "subsections": [
+          {
+            "heading": "",
+            "content": "These terms are interpreted exclusively under Mexican federal law, particularly the Federal Civil Code, the Federal Consumer Protection Law, and the Commercial Code. The parties expressly submit to the federal courts of Mexico City for any dispute that is not subject to arbitration."
+          }
+        ]
+      },
+      {
+        "title": "Updates to the Terms",
+        "subsections": [
+          {
+            "heading": "Changes and reviews",
+            "content": "We review these terms annually to incorporate technological developments, changes in industry best practices, regulatory updates, and user feedback on clarity and practical application. Substantial changes require 45 days' advance notice and a 15-day comment period."
+          }
+        ]
+      }
+    ]
+  },
+  "refunds": {
+    "title": "Refund Policy",
+    "guarantee": "We back our scientific and technical services with verifiable results.",
+    "address": "Avenida Insurgentes Sur, Nº933, Int 102, Piso 1, Colonia Nápoles, Alcaldía Benito Juárez, C.P, 03810, CDMX",
+    "phone": "+52 55 5682 4394",
+    "sections": [
+      {
+        "title": "Commitment to Customer Satisfaction",
+        "content": "At PLATAFORMATEC we start from a simple idea: every scientific and technical service must deliver tangible, measurable value. Our refund policy applies exclusively to professional services and seeks to guarantee transparency and fairness when agreed standards are not met."
+      },
+      {
+        "title": "Services Covered",
+        "content": "This policy applies to PLATAFORMATEC services, including, by way of example and not limitation:",
+        "items": [
+          "Scientific and technical consulting.",
+          "Development of methodologies applied to R&D processes.",
+          "Technology platform services and analysis tools.",
+          "Training, certification, and scientific mentoring programs."
+        ]
+      },
+      {
+        "title": "When a Refund Applies",
+        "content": "The client may request a refund only in the following cases:",
+        "numberedItems": [
+          "Failure to meet the technical specifications documented in the contract or service proposal.",
+          "Serious deficiencies in deliverables that directly affect the usefulness of the contracted service.",
+          "Unjustified delays exceeding 40% of the agreed schedule and attributable to PLATAFORMATEC.",
+          "Persistent technical failures in platforms or tools that prevent use of the service.",
+          "Cancellation of the service by PLATAFORMATEC before its full execution."
+        ]
+      },
+      {
+        "title": "Exceptions",
+        "items": [
+          "No refund applies once the service has been fully provided or entirely used by the client.",
+          "No refunds are granted for causes attributable to the client (lack of participation, delays in delivering information, or failure to meet their own technical requirements).",
+          "Certifications and accreditations issued are non-refundable once granted."
+        ]
+      },
+      {
+        "title": "How to Request a Refund",
+        "content": "Requests must be sent in writing to cuentanos@plataformatec.com.mx and include:",
+        "numberedItems": [
+          "Name or legal name of the contracting party.",
+          "Proof of payment and billing details.",
+          "Contracted service, dates, and agreed deliverables.",
+          "Objective evidence of the breach."
+        ],
+        "footer": "PLATAFORMATEC will review the request within 10 to 15 business days and notify the client of its decision. If approved, the refund will be issued through the same payment method used in the original transaction."
+      },
+      {
+        "title": "Final Provisions",
+        "content": "This policy takes effect upon publication and applies to all engagements made after that date. PLATAFORMATEC reserves the right to modify this policy with 15 calendar days' prior notice through its official channels. Its interpretation and application are governed by Mexican law and the jurisdiction set forth in PLATAFORMATEC's general Terms and Conditions."
+      }
+    ]
+  }
+}
